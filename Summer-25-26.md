@@ -1,6 +1,4 @@
-Welcome to the genomics-invoicing-25-26Summer-Test wiki!
-
-# Genomics Invoicing Project: User Handbook (Web Version)
+# Welcome to the genomics-invoicing-25-26Summer-Test wiki! 👋
 
 This handbook provides instructions for accessing the web application and managing the master spreadsheet.
 
