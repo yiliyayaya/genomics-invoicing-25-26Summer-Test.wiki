@@ -10,7 +10,7 @@ This section outlines how to access the application and generate quotes. **No so
 
 ### 1. Access the App
 * **Link:** [https://genomics-invoicing-demo.shinyapps.io/GI-Test/](https://genomics-invoicing-demo.shinyapps.io/GI-Test/)
-* **Demo Video:** [Click here to watch the workflow](https://your-link-here) (if the link does not work, try [this backup link](https://your-link-here)).
+* **Demo Video:** [Click here to watch the workflow](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FGenomics%20Invoicing%2F2025%2026%20Summer%2FProject%20Methodology%2FDemoVideo%5FPleaseDontMove%2EMOV&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E6474847c%2D782f%2D4301%2Daf2e%2D354cbd5b169a).
 
 ### 2. Usage Steps
 
